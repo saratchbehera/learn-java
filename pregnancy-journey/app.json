@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Pregnancy Journey",
+    "slug": "pregnancy-journey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#E91E8C",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pregnancyjourney.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Required to take bump photos for the gallery.",
+        "NSPhotoLibraryUsageDescription": "Required to select photos for your bump gallery."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E91E8C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.pregnancyjourney.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "pregnancyjourney",
+    "plugins": [
+      "expo-secure-store",
+      "expo-font"
+    ]
+  }
+}
